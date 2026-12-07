@@ -20,8 +20,6 @@
     "src/features/god-mode/god-mode.css",
     "src/features/god-mode/README.md",
     "tests/god-mode.test.js",
-    "src/features/god-mode/KineticText.jsx",
-    "src/features/god-mode/motion.js",
-    "src/features/god-mode/kinetic.css"
+    "src/features/god-mode/KineticText.jsx"
   ]
 }

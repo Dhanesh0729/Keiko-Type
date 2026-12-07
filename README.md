@@ -1,6 +1,6 @@
 # Keiko — find your flow
 
-A React typing practice app with timed, word count, quote, and custom text tests; live WPM and accuracy; an animated companion; synthesized keystroke sounds; eleven themes; custom accent colors; a reactive keyboard; progress analytics; and JSON backups.
+A React typing practice app with timed, word count, quote, and custom text tests; live WPM and accuracy; an animated companion; synthesized keystroke sounds; seventeen themes; custom accent colors; a reactive keyboard; progress analytics; and JSON backups.
 
 ## Run
 
@@ -31,7 +31,7 @@ Choose **untimed** for a continuously extended passage. Escape completes the mat
 
 Open **Companion studio** from the sidebar or companion gear to set a name, hair and outfit colors, skin tone, clothing, accessories, personality, animation/reaction preferences, and a celestial, storm, or phoenix divine form. Settings persist automatically. The studio previews appearances and reactions without altering performance history.
 
-God Mode keeps the typing passage steady while surrounding headings and sidebar lettering tremble and scatter as sustained pace rises. Slowing down reduces the effect, and ending/resetting the session restores everything. Its interactive preview has a pace slider: hold a high pace, ease off, then accelerate again. It stays open until you end it or start typing. Reduced motion is respected.
+God Mode retains companion transformation, aura, sound and session reset. Letter falling/scattering has been removed; all headings and labels remain intact.
 
 ## Authentication
 
@@ -50,3 +50,7 @@ Public routes: /about, /help, /contact and /privacy. Configure VITE_CONTACT_EMAI
 Public connection settings are configured locally for the supplied project. Run supabase/SETUP.sql in the project owner's SQL editor and activate the native Clerk/Supabase third-party integration. Confirm the keiko-daily-retention Cron job. Only verified Clerk JWT subjects authorize cloud reads/writes; service-role keys and database passwords must never enter VITE variables.
 
 The full implementation plan, editable deployment settings, verification matrix, remaining service checks and separate skill guides are in docs/antigravity/README.md. Real signup/sign-in and live two-user cloud verification still require owner access; local SQL tests are not a substitute for those checks.
+
+## Personalization update
+
+17 themes and 12 audible sound profiles plus Off. Distinct synthesis recipes live in src/sounds.js; the sound studio describes each profile. The selected sound preview is independent from God Mode audio. Full end-to-end documentation, including AdSense planning, is indexed in docs/antigravity/README.md. Ads are not enabled.

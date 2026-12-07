@@ -9,10 +9,10 @@ Keiko is a friendly typing practice application with an original anime-inspired 
 - Untimed practice ends on Escape or five seconds without a character edit. Exclude the inactivity grace period from scoring.
 - Wall-clock deadlines reject late input, including after background throttling.
 - WPM, accuracy, raw speed, reactive keyboard, corrected mistakes and per-second match graphs.
-- Eleven themes, light/dark, RGB/hex accent and sound studio.
+- Seventeen themes, light/dark, RGB/hex accent and sound studio.
 - Original companion appearance/personality controls and reaction previews; hands type and use the mouse. Hiding the companion fills the typing width.
 - Unchecking divine preview restores ordinary eyes/eyebrows. Keep the removed green chest diamond removed.
-- God Mode temporarily changes costume, sound and palette. Continuous pace drives decorative lettering: holding speed holds scattering; slowing reassembles; accelerating scatters again. Never scatter the typing passage. Ending/resetting restores prior preferences.
+- God Mode temporarily changes costume, sound and palette. Letter scattering has been removed. Keep all headings and labels intact during God Mode.
 - Preserve selective God Mode rollback. Refresh its derived baseline after changing main.jsx; rollback must keep unrelated features.
 
 ## Requested launch work

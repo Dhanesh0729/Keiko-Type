@@ -21,7 +21,7 @@ export function recentTypingPace(events,elapsed,windowSeconds=2){
   return count*12/Math.min(windowSeconds,elapsed);
 }
 
-// Holding the threshold holds full breakup indefinitely. No momentum bonus decays.
+// Pace intensity (0-1) for companion moods. Holding the threshold holds full intensity; no momentum bonus decays.
 // Smoothstep provides a gentle return below the threshold, without a hard cutoff.
 export function godModePower(pace,threshold){
   const pedal=Math.max(0,Math.min(1,(pace/Math.max(1,threshold)-.45)/.55));

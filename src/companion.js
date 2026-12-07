@@ -7,8 +7,8 @@ export function getCompanionReaction({running=false,result=null,god=false,power=
   if(settings.buddyReactions===false)return {mood:'idle',label:'Here with you',message:'Your space. Your pace. I’m right here.'};
   if(god){
     if(recentMistake)return {mood:'determined',label:'Recovery arc',message:roast?'Even a deity can find the wrong key. Recover your aura.':'One missed key doesn’t erase that power. Breathe. We keep going.'};
-    if(power>=.72)return {mood:'overdrive',label:'Reality breaker',message:'THE LETTERS ARE FALLING OFF THE PAGE!! YOU’RE STILL GETTING FASTER?!'};
-    if(power>=.36)return {mood:'charged',label:'Power rising',message:'I CAN FEEL IT!! Your pace is climbing. The whole space is coming apart!'};
+    if(power>=.72)return {mood:'overdrive',label:'Reality breaker',message:'LIMITERS ARE OFF!! YOU’RE STILL GETTING FASTER?!'};
+    if(power>=.36)return {mood:'charged',label:'Power rising',message:'I CAN FEEL IT!! Your pace is climbing. Keep that streak burning!'};
     return {mood:'ecstatic',label:'Ascended',message:'THAT’S YOUR FINAL FORM!! I’m your divine keyboard guardian now!'};
   }
   if(result){

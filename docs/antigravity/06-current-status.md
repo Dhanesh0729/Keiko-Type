@@ -33,3 +33,11 @@ Updated 7 November 2026. Read this before making claims about completion.
 - Set real public support contacts before launch. No production deployment, domain purchase, ad approval, automatic remote backups or external Clerk-user-deletion webhook has been completed.
 
 Do not claim the entire launch is verified while these gates remain open. Update this file with observed evidence as they are completed. Private log payloads, IP addresses, session tokens and secrets must stay out of the handoff.
+
+## 4 December 2026 personalization revision
+
+Letter scattering is removed from runtime text rendering; remaining God Mode features are retained. Six themes and six audible sounds added (17 themes, 12 sounds plus Off total). Sound synthesis now uses distinct layered recipes. End-to-end local/deployment/AdSense/operations/catalog/release guides and separate workflow skills are added. Ads remain inactive. Live auth, cloud, visual and listening verification require separate evidence.
+
+### Verification for this revision
+
+All 45 host tests passed, including intact text during God Mode, retained effects, distinct audio synthesis graphs, silent Off/zero volume, and noise-only rain/paper profiles. Production build passed. Audio graph checks do not replace subjective listening; no browser visual or live account verification is claimed for this revision.

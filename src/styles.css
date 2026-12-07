@@ -13,3 +13,5 @@
 .second-scrubber input{-webkit-appearance:none;appearance:none;height:5px;background:var(--border);border-radius:5px;cursor:pointer}.second-scrubber input::-webkit-slider-thumb{-webkit-appearance:none;width:14px;height:14px;background:var(--accent);border:2px solid var(--panel);border-radius:50%;box-shadow:0 0 0 1px var(--accent)}.second-scrubber input::-moz-range-thumb{width:11px;height:11px;background:var(--accent);border:2px solid var(--panel);border-radius:50%}@media(max-width:480px){.match-chart .axis-label{font-size:17px}.match-chart .axis-title{font-size:15px}}
 
 .practice-layout.without-companion{grid-template-columns:minmax(0,1fr)}.keyboard-section.full-width{max-width:100%}
+
+.sound-description{display:block;font-size:10px;line-height:1.6;color:var(--muted);margin-top:4px;text-align:left}.sound-list button{min-height:52px}.preview-blueprint{background-image:linear-gradient(#3267bc12 1px,transparent 1px),linear-gradient(90deg,#3267bc12 1px,transparent 1px)!important;background-size:16px 16px!important}

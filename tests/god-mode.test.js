@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import React,{act} from 'react';
 import {JSDOM} from 'jsdom';
-import {scatterFor} from '../src/features/god-mode/motion.js';
+
 import {godModeBaseline,godModeThreshold,qualifiesForGodMode,useGodMode,godModePower,recentTypingPace} from '../src/features/god-mode/logic.js';
 
 // Initialize a DOM before React DOM detects browser input-event support.
@@ -92,17 +92,10 @@ test('God Mode can be selectively removed while preserving all pre-feature code 
   assert.ok(source.includes("['free',Sparkles,'untimed']"));
 });
 
-test('the accelerator holds full breakup at the God Mode threshold and returns progressively below it',()=>{
+test('God Mode effect power follows sustained pace',()=>{
  assert.equal(godModePower(52,52),1);assert.equal(godModePower(65,52),1);assert.equal(godModePower(999,52),1);
  assert.ok(godModePower(40,52)>godModePower(30,52));assert.ok(godModePower(40,52)<1);assert.equal(godModePower(0,52),0);
- for(let i=0;i<30;i++){
-   const original=scatterFor(i,0),fallen=scatterFor(i,1);
-   assert.equal(original.x,0);assert.equal(original.y,0);assert.equal(Math.abs(original.rotation),0);assert.equal(original.opacity,1);assert.ok(fallen.y>20);
-   for(let step=1;step<=100;step++){
-     const a=scatterFor(i,(step-1)/100),b=scatterFor(i,step/100);
-     assert.ok(Math.abs(b.y-a.y)<4,'letter trajectories must be continuous without position buckets');
-   }
- }
+
 });
 
 test('preview pedal can hold, release, and accelerate again without resetting the mode',()=>{
@@ -120,7 +113,7 @@ test('recent typing pace ignores old bursts and counts correct attempts inside a
  assert.equal(recentTypingPace([],0),0);
 });
 
-test('sustained fast typing stays fallen, slowing reassembles it, and renewed pace breaks it apart again',()=>{
+test('God Mode effect power follows sustained pace, slowing, and renewed acceleration',()=>{
  const app=mountMode();const input=document.querySelector('input');input.focus();
  const fast=Array.from({length:101},(_,i)=>({at:i*.2,correct:true}));
  const drive=(elapsed,events)=>app.render({running:true,correct:events.filter(e=>e.at<=elapsed).length,errors:0,wpm:65,elapsed,events});
